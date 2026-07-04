@@ -1,12 +1,44 @@
+import axios from 'axios';
 import React from 'react';
 import Modal from 'react-modal';
+import Swal from 'sweetalert2';
 
 Modal.setAppElement('#root');
 
 const ReferModal = ({ isOpen, onRequestClose }) => {
-  const handleSubmit = (event) => {
+  const handleSubmit = async (event) => {
     event.preventDefault();
-    onRequestClose();
+    const form = event.target;
+    const name = form.Name.value;
+    const email = form.Email.value;
+    const refereeName = form.refereeName.value;
+    const refereeEmail = form.refereeEmail.value;
+    const info = {name,email,refereeName,refereeEmail};
+
+    try {
+        const {data} = await axios.post('https://learn-and-earn.onrender.com/refer_info',info);
+        if(data.message === "Data inserted successfully"){
+          Swal.fire({
+            position: "top",
+            icon: "success",
+            title: "Refer info save to database",
+            showConfirmButton: false,
+            timer: 1500
+          });
+          onRequestClose();
+        }else{
+          Swal.fire({
+            position: "top",
+            icon: "error",
+            title: "Something wrong",
+            showConfirmButton: false,
+            timer: 1500
+          });
+          onRequestClose();
+        }
+    } catch (error) {
+        console.log(error);
+    }
   };
 
   return (
