@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "Program": "Professional Certificate in Data Science",
+    "ReferrerBonus": "$100",
+    "ReferralBonus": "$50"
+  },
+  {
+    "id": 2,
+    "Program": "Advanced Diploma in Digital Marketing",
+    "ReferrerBonus": "$150",
+    "ReferralBonus": "$75"
+  },
+  {
+    "id": 3,
+    "Program": "Executive MBA Program",
+    "ReferrerBonus": "$120",
+    "ReferralBonus": "$60"
+  },
+  {
+    "id": 4,
+    "Program": "Certified Blockchain Developer Course",
+    "ReferrerBonus": "$80",
+    "ReferralBonus": "$40"
+  },
+  {
+    "id": 5,
+    "Program": "UX/UI Design Bootcamp",
+    "ReferrerBonus": "$200",
+    "ReferralBonus": "$100"
+  }
+]
