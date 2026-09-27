@@ -1,8 +1,17 @@
 import { useEffect, useState } from "react";
+import Refer_Form from "../Refer_Form/Refer_Form";
 
 const Refer_Benefits = () => {
   const [benefits, setBenefits] = useState([]);
   const [allProgram, setAllProgram] = useState([]);
+  const [isOpen, setIsOpen] = useState(false);
+  const [isModalOpen, setIsModalOpen] = useState(false);
+  const openModal = () => setIsModalOpen(true);
+  const closeModal = () => setIsModalOpen(false);
+
+  const toggleDropdown = () => {
+    setIsOpen(!isOpen);
+  };
 
   const getBenefits = () => {
     fetch("/refer_benefits.json")
@@ -100,6 +109,66 @@ const Refer_Benefits = () => {
             </tbody>
           </table>
         </div>
+      </div>
+
+      {/* Dropdown */}
+      <div className="relative flex justify-end my-4">
+        <button
+          onClick={toggleDropdown}
+          className="relative flex items-center p-2 text-sm text-gray-600 bg-white border border-transparent rounded-md shadow focus:border-blue-500 focus:ring-opacity-40 focus:ring-blue-300 dark:focus:ring-blue-400 focus:ring focus:outline-none"
+        >
+          <span className="mx-1">Show More</span>
+          <svg
+            className={`w-5 h-5 mx-1 ${isOpen ? "transform rotate-180" : ""}`}
+            viewBox="0 0 24 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M12 15.713L18.01 9.70299L16.597 8.28799L12 12.888L7.40399 8.28799L5.98999 9.70199L12 15.713Z"
+              fill="currentColor"
+            ></path>
+          </svg>
+        </button>
+        {isOpen && (
+          <div
+            className="absolute right-0 z-20 w-56 py-2 mt-2 overflow-hidden origin-top-right bg-blue-400 rounded-md shadow-xl"
+            style={{ top: "100%" }}
+          >
+            <a
+              className="flex items-center p-3 text-sm transition-colors duration-300 transform"
+              href="#"
+            >
+              Program
+            </a>
+            <a
+              className="flex items-center p-3 text-sm transition-colors duration-300 transform"
+              href="#"
+            >
+              Program
+            </a>
+            <a
+              className="flex items-center p-3 text-sm transition-colors duration-300 transform"
+              href="#"
+            >
+              Program
+            </a>
+          </div>
+        )}
+      </div>
+
+      {/* Refer button */}
+      <div className="flex justify-center">
+        <button
+          onClick={openModal}
+          className="mt-8 px-6 py-3 bg-blue-600 text-white rounded-lg shadow hover:bg-blue-500 transition"
+        >
+          Refer Now
+        </button>
+        <Refer_Form
+          isOpen={isModalOpen}
+          onRequestClose={closeModal}
+        ></Refer_Form>
       </div>
     </section>
   );
