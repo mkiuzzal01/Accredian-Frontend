@@ -4,7 +4,19 @@ const FAQ = () => {
   const [selectedTab, setSelectedTab] = useState("Eligibility");
 
   const faqContent = {
-    Eligibility: [],
+    Eligibility: [
+      {
+        question:
+          "Do I need to have prior Product Management and Project Management experience to enroll in the program?",
+        answer:
+          "No, the program is designed to be inclusive of all levels of experience. All topics will be covered from the basics, making it suitable for individuals from any field of work.",
+      },
+      {
+        question: "What is the minimum system configuration required?",
+        answer:
+          "The minimum system configuration required is a modern computer with an internet connection.",
+      },
+    ],
     "How To Use?": [],
     "Terms & Conditions": [],
   };
@@ -31,7 +43,32 @@ const FAQ = () => {
               </button>
             ))}
           </div>
-          <div className="flex-1"></div>
+          <div className="flex-1">
+            {faqContent[selectedTab].map((item, index) => (
+              <details key={index} className="mb-4 group">
+                <summary className="flex items-center py-2 text-lg font-medium cursor-pointer">
+                  <svg
+                    className="w-5 h-5 mr-2 text-gray-600 group-open:rotate-90 transition-transform"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      strokeWidth="2"
+                      d="M9 5l7 7-7 7"
+                    ></path>
+                  </svg>
+                  {item.question}
+                </summary>
+                <div className="px-4 pb-4">
+                  <p>{item.answer}</p>
+                </div>
+              </details>
+            ))}
+          </div>
         </div>
       </div>
     </section>
