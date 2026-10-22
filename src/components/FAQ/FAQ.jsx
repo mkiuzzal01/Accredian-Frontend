@@ -17,8 +17,20 @@ const FAQ = () => {
           "The minimum system configuration required is a modern computer with an internet connection.",
       },
     ],
-    "How To Use?": [],
-    "Terms & Conditions": [],
+    "How To Use?": [
+      {
+        question: "How do I start using the platform?",
+        answer:
+          "You can start by signing up and following the onboarding process.",
+      },
+    ],
+    "Terms & Conditions": [
+      {
+        question: "What are the terms and conditions?",
+        answer:
+          "Please refer to our terms and conditions page for detailed information.",
+      },
+    ],
   };
 
   return (
