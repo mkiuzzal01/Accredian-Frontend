@@ -17,6 +17,185 @@ const Footer = () => {
         </div>
 
         <hr className="h-px my-6 bg-gray-300 border-none dark:bg-gray-700" />
+
+        <div className="flex flex-col px-5 lg:flex-row md:flex-row text-white justify-between">
+          <div className="">
+            <h4 className="text-2xl  pb-5 lg:ms-4">Program</h4>
+            <div className="space-y-4">
+              <div class="flex justify-between items-center focus:outline-none">
+                <h1 class="mx-4 text-xl text-gray-700 dark:text-white">
+                  Data Science & AI
+                </h1>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="flex-shrink-0 w-6 h-6 text-blue-500"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M12 4v16m8-8H4"
+                  />
+                </svg>
+              </div>
+              <div class="flex justify-between items-center focus:outline-none">
+                <h1 class="mx-4 text-xl text-gray-700 dark:text-white">
+                  Product Management
+                </h1>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="flex-shrink-0 w-6 h-6 text-blue-500"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M12 4v16m8-8H4"
+                  />
+                </svg>
+              </div>
+              <div class="flex justify-between items-center focus:outline-none">
+                <h1 class="mx-4 text-xl text-gray-700 dark:text-white">
+                  Business Analytics
+                </h1>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="flex-shrink-0 w-6 h-6 text-blue-500"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M12 4v16m8-8H4"
+                  />
+                </svg>
+              </div>
+              <div class="flex justify-between items-center focus:outline-none">
+                <h1 class="mx-4 text-xl text-gray-700 dark:text-white">
+                  Digital Transformation
+                </h1>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="flex-shrink-0 w-6 h-6 text-blue-500"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M12 4v16m8-8H4"
+                  />
+                </svg>
+              </div>
+              <div class="flex justify-between items-center focus:outline-none">
+                <h1 class="mx-4 text-xl text-gray-700 dark:text-white">
+                  Business Management
+                </h1>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="flex-shrink-0 w-6 h-6 text-blue-500"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M12 4v16m8-8H4"
+                  />
+                </svg>
+              </div>
+              <div class="flex justify-between items-center focus:outline-none">
+                <h1 class="mx-4 text-xl text-gray-700 dark:text-white">
+                  Project Management
+                </h1>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="flex-shrink-0 w-6 h-6 text-blue-500"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M12 4v16m8-8H4"
+                  />
+                </svg>
+              </div>
+              <div class="flex justify-between items-center focus:outline-none">
+                <h1 class="mx-4 text-xl text-gray-700 dark:text-white">
+                  Strategy & Leadership
+                </h1>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="flex-shrink-0 w-6 h-6 text-blue-500"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M12 4v16m8-8H4"
+                  />
+                </svg>
+              </div>
+              <div class="flex justify-between items-center focus:outline-none">
+                <h1 class="mx-4 text-xl text-gray-700 dark:text-white">
+                  Senior Management
+                </h1>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="flex-shrink-0 w-6 h-6 text-blue-500"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M12 4v16m8-8H4"
+                  />
+                </svg>
+              </div>
+              <div class="flex justify-between items-center focus:outline-none">
+                <h1 class="mx-4 text-xl text-gray-700 dark:text-white">
+                  Fintech
+                </h1>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="flex-shrink-0 w-6 h-6 text-blue-500"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M12 4v16m8-8H4"
+                  />
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </footer>
   );
