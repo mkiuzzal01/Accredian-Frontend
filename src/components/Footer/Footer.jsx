@@ -195,6 +195,24 @@ const Footer = () => {
               </div>
             </div>
           </div>
+          <div className="space-y-2">
+            <h4 className="text-2xl pb-5">Contact US</h4>
+            <div>
+              <p>
+                Email us (For Data Science Queries): admissions@accredian.com
+              </p>
+              <p>Email us (For Product Management Queries):pm@accredian.com</p>
+              <p>
+                Data Science Admission Helpline:+91 9079653292 (9 AM - 7 PM)
+              </p>
+              <p>Product Management Admission Helpline:+91 9625811095</p>
+              <p>Enrolled Student Helpline: +91 7969322507</p>
+              <p>
+                Office Address: 4th Floor, 250, Phase IV, Udyog Vihar, Sector
+                18, Gurugram, Haryana 122015
+              </p>
+            </div>
+          </div>
         </div>
       </div>
     </footer>
