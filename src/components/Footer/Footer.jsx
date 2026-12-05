@@ -1,3 +1,6 @@
+import { FaFacebook, FaInstagram, FaTwitter, FaYoutube } from "react-icons/fa";
+import { FaLinkedin } from "react-icons/fa";
+
 const Footer = () => {
   return (
     <footer className="bg-[#282828] mt-24">
@@ -22,13 +25,13 @@ const Footer = () => {
           <div className="">
             <h4 className="text-2xl  pb-5 lg:ms-4">Program</h4>
             <div className="space-y-4">
-              <div class="flex justify-between items-center focus:outline-none">
+              <div class="flex items-center justify-between focus:outline-none">
                 <h1 class="mx-4 text-xl text-gray-700 dark:text-white">
                   Data Science & AI
                 </h1>
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
-                  class="flex-shrink-0 w-6 h-6 text-blue-500"
+                  class="flex-shrink-0 w-6 h-6  text-blue-500"
                   fill="none"
                   viewBox="0 0 24 24"
                   stroke="currentColor"
@@ -180,7 +183,7 @@ const Footer = () => {
                 </h1>
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
-                  class="flex-shrink-0 w-6 h-6 text-blue-500"
+                  class="flex-shrink-0 w-6 h-6  text-blue-500"
                   fill="none"
                   viewBox="0 0 24 24"
                   stroke="currentColor"
@@ -211,6 +214,28 @@ const Footer = () => {
                 Office Address: 4th Floor, 250, Phase IV, Udyog Vihar, Sector
                 18, Gurugram, Haryana 122015
               </p>
+              <p>Why Accredian</p>
+              <p>Follow Us</p>
+              <div className="flex space-x-2">
+                <FaLinkedin  size={25}/>
+                <FaFacebook size={25} />
+                <FaYoutube  size={25}/>
+                <FaTwitter  size={25}/>
+                <FaInstagram  size={25}/>
+              </div>
+            </div>
+          </div>
+          <div>
+            <h4 className="text-2xl pb-5">Accredian</h4>
+            <div className="flex flex-col space-y-2">
+              <a href="#">About</a>
+              <a href="#">Career</a>
+              <a href="#">Blog</a>
+              <a href="#">Admission Policy</a>
+              <a href="#">Referral Policy</a>
+              <a href="#">Privacy Policy</a>
+              <a href="#">Terms Of Service</a>
+              <a href="#">Master FAQs</a>
             </div>
           </div>
         </div>
