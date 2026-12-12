@@ -239,6 +239,11 @@ const Footer = () => {
             </div>
           </div>
         </div>
+        <div className="py-10">
+          <p className="text-center text-gray-800 dark:text-white">
+          © 2024 Accredian A Brand of FullStack Education Pvt Ltd. All Rights Reserved
+          </p>
+        </div>
       </div>
     </footer>
   );
